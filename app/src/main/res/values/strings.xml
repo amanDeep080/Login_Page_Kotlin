@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">CALogin</string>
+    <string name="login">Login</string>
+    <string name="username">Aman</string>
+    <string name="password">123456</string>
+    <string name="remember_me">Remember Me</string>
+    <string name="enable_notifications">Enable Notifications</string>
+    <string name="login_success">Login Successful Amandeep</string>
+    <string name="username_error">Username must be at least 4 characters</string>
+    <string name="password_error">Password must be at least 6 characters</string>
+</resources>

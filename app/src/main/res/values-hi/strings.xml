@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">सीए लॉगिन</string>
+    <string name="login">लॉगिन</string>
+    <string name="username">उपयोगकर्ता नाम</string>
+    <string name="password">पासवर्ड</string>
+    <string name="remember_me">याद रखें</string>
+    <string name="enable_notifications">सूचनाएँ सक्षम करें</string>
+    <string name="login_success">लॉगिन सफल</string>
+    <string name="username_error">यूज़रनेम कम से कम 4 अक्षरों का होना चाहिए</string>
+    <string name="password_error">पासवर्ड कम से कम 6 अक्षरों का होना चाहिए</string>
+</resources>
+
